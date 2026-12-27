@@ -66,3 +66,4 @@ Known Limitations
 - Background downloading is not implemented as an Android foreground service yet.
   Legal
   This tool is intended for personal/legal use only. The author/contributors are not responsible for misuse.
+# This is Prototype For Windows , Android And Linux Still in Development
